@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../style/style.css">
+  <link rel="stylesheet" href="../style/style-main.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+  <title>Home</title>
+</head>
+<!-- npm i bootstrap@5.3.8 -->
+
+<body>
+  <header id="cabecalho">
+    <div id="logo">
+      <span class="material-symbols-outlined" id="aviao">
+        travel
+      </span>
+      <img src="../img/logo.png" alt="logo">
+    </div>
+    <nav>
+      <p>Destinos</p>
+      <p>Promoções</p>
+      <p>Viajar</p>
+    </nav>
+    <div id="botoes_header">
+      <button type="button" id="entrar"><span class="material-symbols-outlined" class="person">
+          person
+        </span>Entrar
+      </button>
+      <button type="button" id="cadastre-se">Cadastre-se</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="conteudo">
+      <div id="conteudo__texto">
+        <h2 id="conteudo__desconto">🎉 Até 40% OFF em passagens selecionadas</h2>
+        <h1 id="conteudo__texto__subtitulo">Sua próxima aventura</h1>
+        <h2 id="conteudo__texto__subtitulo">começa aqui!</h2>
+        <h3>Encontre passagens com os melhores preços para
+          qualquer lugar do mundo. Viajar nunca foi tão fácil e
+          acessível!</h3>
+      </div>
+      <div id="conteudo__vantagem">
+        <div id="conteudo__vantagem_contain__um">
+          <div id="box__description" class="margin">
+            <div>
+              <span class="icone"><span class="material-symbols-outlined">
+                  shield
+                </span></span>
+            </div>
+            <div id="conteudo__dados__vantagem">
+              <h4>Compra Segura</h4>
+              <p class="descricao">Dados protegidos</p>
+            </div>
+          </div>
+          <div id="box__description">
+            <div>
+              <span class="icone"><span class="material-symbols-outlined">
+                  credit_card
+                </span></span>
+            </div>
+            <div id="conteudo__dados__vantagem">
+              <h4>12x sem juros</h4>
+              <p class="descricao">No cartão de crédito</p>
+            </div>
+          </div>
+        </div>
+        <div id="conteudo__vantagem_contain__dois">
+          <div id="box__description" class="margin">
+            <div>
+              <span class="icone"><span class="material-symbols-outlined">
+                  av_timer
+                </span></span>
+            </div>
+            <div id="conteudo__dados__vantagem">
+              <h4>Melhor Preço</h4>
+              <p class="descricao">Garantia ou devolvemos</p>
+            </div>
+          </div>
+          <div id="box__description">
+            <div>
+              <span class="icone"><span class="material-symbols-outlined">
+                  headphones
+                </span></span>
+            </div>
+            <div id="conteudo__dados__vantagem">
+              <h4>Suporte 24h</h4>
+              <p class="descricao">Sempre disponível</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="conteudo__campos">
+      <div id="container__local">
+        <div id="container__local__titulos">
+          <h3>Para onde vamos? ✈️</h3>
+          <p>Preencha os dados e encontre as melhores ofertas</p>
+        </div>
+        <div id="section_locais">
+          <div id="locais">
+            <div id="locais__box">
+              <div id="container__origem">
+                <label for="origem">Origem</label>
+                <div class="local">
+                  <span class="material-symbols-outlined">
+                    location_on
+                  </span>
+                  <input type="text" name="origem" id="origem" placeholder="Rio de Janeiro">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="vai__vem"><span class="material-symbols-outlined">
+              compare_arrows
+            </span></div>
+          <div id="locais">
+            <div id="locais__box">
+              <div id="container__destino">
+                <label for="destino">Destino</label>
+                <div class="local">
+                  <span class="material-symbols-outlined icon__um">
+                    location_on
+                  </span>
+                  <input type="text" name="destino" id="destino" placeholder="São Paulo">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="section_datas">
+        <div id="datas">
+          <div id="locais__box">
+            <div id="container__origem">
+              <label for="date_origem">Origem</label>
+              <div class="local">
+                <span class="material-symbols-outlined">
+                  calendar_today
+                </span>
+                <input type="date" name="origem" id="date_origem">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="datas">
+          <div id="locais__box">
+            <div id="container__destino">
+              <div id="opcional">
+                <label for="date__destino">Destino</label>
+                <span>
+                  <label for="ida__volta"> Ida e Volta</label>
+                  <input type="checkbox" id="ida__volta" name="ida__volta" value="ida__volta" checked>
+                </span>
+              </div>
+              <div class="local">
+                <span class="material-symbols-outlined icon__dois">
+                  calendar_today
+                </span>
+                <input type="date" name="date__destino" id="date__destino">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="section_dados">
+        <div id="datas">
+          <div id="locais__box">
+            <div id="container__origem">
+
+              <div class="local">
+                <span class="material-symbols-outlined">
+                  group
+                </span>
+                <label for="adultos">Adultos</label>
+                <select type="number" name="date__destino" id="adultos">
+                  <option>0</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>+3</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="datas">
+          <div id="locais__box">
+            <div id="container__destino">
+
+              <div class="local">
+                <span class="material-symbols-outlined icon__dois">
+                  child_care
+                </span>
+                <label for="criancas">Crianças</label>
+                <select type="number" name="date__destino" id="criancas">
+                  <option>0</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>+3</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="section_dados">
+        <div id="datas">
+          <div id="locais__box">
+            <div id="container__origem">
+              <label for="transporte">Transporte</label>
+              <div class="local">
+                <select type="number" name="date__destino" id="transporte">
+                  <option class="transporte"><span>🚢 &nbsp;&nbsp; Navio</span></option>
+                  <option class="transporte"><span>🚌 &nbsp;&nbsp; Ônibus</span></option>
+                  <option class="transporte"><span>🚆 &nbsp;&nbsp; Trem</span></option>
+                  <option class="transporte"><span>✈️ &nbsp;&nbsp; </span>Avião</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="datas">
+          <div id="locais__box">
+            <div id="container__destino">
+              <label for="classe">Classe</label>
+              <div class="local">
+                <select type="number" name="date__destino" id="classe">
+                  <option>Econômica</option>
+                  <option>Executiva</option>
+                  <option>Primeira Classe</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div id="busca">
+        <button id="buscar__passagem"><span class="material-symbols-outlined">
+            search
+          </span> <span>Buscar Passagens</span></button>
+      </div>
+    </div>
+
+  </main>
+  <footer id="rodape">
+
+
+  </footer>
+  <script src="../js/script.js"></script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+<!-- <html>
+
+<head>
+
+</head>
+
+<body>
+  <h1>Frame Interno</h1>
+
+  <p>Esta página será mostrada em um frame interno.</p>
+
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+  <p>Colocando vários parágrafos para testar a barra de rolagem.</p>
+
+  <label for="numero">Digite seu telefone:</label>
+  <input type="tel" name="phone" id="numero" placeholder="Digite seu número de telefone">
+<input type="checkbox" name="" id="">
+<input type="image" src="" alt="">
+
+
+
+
+
+<iframe width="400" height="315" src="https://www.youtube.com/embed/HrvTsw8GLMI?si=1YOOi_gBUv1gaKIh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+
+
+</html> -->

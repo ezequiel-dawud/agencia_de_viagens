@@ -1,0 +1,163 @@
+@import url(/style/style.css);
+
+:root {
+    --color-banner-um: linear-gradient(95.83deg, #0DA2E7 0%, #22C3C3 100%);
+    --color-banner-dois: linear-gradient(92.39deg, #F97415 0%, #E92063 100%);
+
+}
+
+main {
+    padding: 0%;
+    display: flex;
+    flex-direction: column;
+    background: var(--color-white);
+    max-height: 100vh;
+}
+
+/* --------conteudo__banner__um -------- */
+#conteudo__banner__um {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 100vw;
+    height: 14vh;
+    background: var(--color-banner-um);
+    color: var(--color-white);
+    padding: 25px;
+
+}
+
+#conteudo__banner__um h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 2.4rem;
+}
+
+#conteudo__banner__um p {
+    font-family: var(--fonte);
+    font-weight: 400;
+}
+
+/* ----------conteudo__banner__section__um--------  */
+#conteudo__banner__dois {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 100vw;
+    height: 7vh;
+    background: var(--color-banner-dois);
+    color: var(--color-white);
+    padding: 25px;
+
+}
+
+#conteudo__banner__dois h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/*--------- conteudo__banner__section__promos --------- */
+#conteudo__banner__section__um {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: auto;
+    padding: 25px 200px;
+    margin-right: auto;
+    height: 20vh;
+}
+
+#conteudo__banner__section__um p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-banner-dois);
+    font-family: var(--fonte);
+    color: var(--color-white);
+    width: 180px;
+    padding: 2px 5px;
+    border-radius: 10px;
+}
+
+#conteudo__banner__section__um h2 {
+    font-family: var(--fonte-titulo);
+    color: black;
+    margin-top: 10px;
+    font-size: 1.8rem;
+}
+
+#conteudo__banner__section__um h3 {
+    font-family: var(--fonte);
+    font-size: 0.875rem;
+    font-weight: 300;
+}
+
+/* --------conteudo__banner__tres-------------*/
+
+#conteudo__banner__section__promos {
+display: flex;
+    flex-direction: row;
+    gap: 30px;
+    height: 50vh;
+    margin-bottom: auto;
+}
+
+#card__promo {
+    width: 250px;
+    height: 310px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px var(--color-texto);
+    margin-bottom: 20vh;
+}
+
+#imagem {
+    border-radius: 10px 10px 0px 0px;
+    height: 60%;
+    background-image: url("../img/5\ -\ Imagens\ do\ projeto\ viagem.jpg");
+    background-size: cover;
+    object-fit: cover;
+    background-position: center;
+}
+
+#detalhes {
+ padding: 10px 0px 0px 15px;
+}
+
+#detalhes h4{
+ font-family: var(--fonte-titulo);
+ margin-top: 5px;
+}
+
+#detalhes h5{
+ font-family: var(--fonte);
+ color: var(--color-texto);
+ display: flex;
+ align-items: center;
+}
+#detalhes h5 span{
+font-size: 0.8rem;
+}
+
+#detalhes p{
+    margin-top: 10px;
+ font-family: var(--fonte);
+ color: var(--color-texto);
+ font-size: 0.7rem;
+}
+#detalhes p span{
+ font-family: var(--fonte);
+ color: var(--color-texto);
+ font-size: 0.9rem;
+}
+#detalhes h6{
+ font-family: var(--fonte-titulo);
+ color: var(--color-icon-volta);
+ font-size: 1.4rem;
+ margin-bottom: 5px;
+}
+#detalhes h6 span{
+ font-family: var(--fonte);
+ color: var(--color-texto);
+ font-size: 0.7rem;
+}

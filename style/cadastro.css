@@ -1,0 +1,53 @@
+@import url(/style/style.css);
+
+main {
+    background: linear-gradient(122.01deg, #0DA2E7 0%, #22C3C3 100%);
+
+    height: 89vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#campos__cadastro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 24vw;
+    height: 75vh;
+    background-color: var(--color-white);
+    border-radius: 10px;
+    padding: 32px;
+    align-items: center;
+}
+
+#logo_cadastro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#logo_cadastro img {
+    width: 70px;
+    height: 39px;
+}
+
+#logo_cadastro span {
+    font-size: 2rem;
+}
+
+#campos__cadastro h2 {
+    margin-top: 0.6rem;
+    font-family: var(--fonte-titulo);
+    font-size: 1.3rem;
+}
+
+#campos__cadastro p {
+    margin-top: 0.2rem;
+    font-family: var(--fonte);
+    font-size: 0.82rem;
+    margin-bottom: auto;
+    color: var(--color-grey);
+}

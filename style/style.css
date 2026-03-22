@@ -1,0 +1,139 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: var(--color-main);
+}
+
+:root {
+    --color-texto: #6C7C93;
+    --color-texto--transp: #ffffffbb;
+    --color-texto--transp-men: #ffffff;
+    --color-botao: linear-gradient(109.29deg, #F97415 0%, #E92063 100%);
+    --color-placeholder: #6d0000;
+    --color-input: #ffee00a1;
+    --color-boorda: #FF4702;
+    --fonte: "Nunito", sans-serif;
+    --color-white: #ffffff;
+    --color-grey: #1D2530;
+    --color-aviao: linear-gradient(135deg, hsl(199, 89%, 48%) 0%, hsl(180, 70%, 45%) 100%);
+    --color-main: linear-gradient(to right, rgba(29, 37, 48, 0.8), rgba(29, 37, 48, 0.6), rgba(29, 37, 48, 0.4));
+    --font-size: 0.9rem;
+    --fonte-titulo:"Fredoka", sans-serif;
+    --color-icon-back: #6c7c935e;
+    --color-icon: #0DA2E7;
+    --color-icon-volta:#F97415;
+    --color-back-input: #E0E6EB;
+}
+
+
+/* --------- Header ----------- */
+#cabecalho {
+    padding: 12px 18%;
+    background-color: var(--color-white);
+    display: flex;
+    height: 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo #botoes_header nav {
+    width: 33%;
+    font-size: 14px;
+    color: var(--color-texto);
+}
+
+#logo img {
+    width: 57px;
+    height: 24px;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    font-family: var(--fonte);
+    font-weight: 600;
+    color: var(--color-texto);
+}
+
+
+#aviao {
+    border: none;
+    padding: 8px;
+    background: var(--color-aviao);
+    border-radius: 50%;
+    color: var(--color-white);
+}
+
+#botoes_header {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+
+}
+
+#entrar {
+    align-items: center;
+    display: flex;
+    width: 91px;
+    height: 36px;
+
+}
+
+.person {
+    width: 16px;
+    height: 16px;
+}
+
+#cadastre-se {
+    width: 102px;
+    height: 36px;
+    background: var(--color-botao);
+    padding: 0;
+    color: var(--color-white);
+}
+
+/* ---------Configurãçoes gerais----------- */
+
+button {
+    padding: 5px 20px;
+    width: 100px;
+    background-color: var(--color-botao);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: var(--fonte);
+}
+
+
+/* ---------Conteudo--------- */
+#container__local__cadastro {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: 20px;
+}
+
+main {
+    height: 89vh;
+    background-image: url("../img/1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* --------------Rodapé-------------- */
+
+#rodape {
+    height: 5vh;
+    background-color: var(--color-grey);
+}
