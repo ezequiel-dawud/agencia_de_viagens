@@ -35,34 +35,41 @@
   <main id="main__cadastro">
     <div id="campos__cadastro">
       <div id="logo_cadastro">
-      <span class="material-symbols-outlined" id="aviao">
-        travel
-      </span>
-      <img src="../img/logo.png" alt="logo__campos">
-    </div>
-    <h2>Crie sua conta ✨</h2>
-    <p>É rápido, gratuito e você ganha ofertas exclusivas!</p>
-      <div id="container__nome">
-        <label for="nome">Digite seu nome:</label>
-        <input type="text" name="nome" id="nome" placeholder="Insira seu nome">
+        <span class="material-symbols-outlined" id="aviao">
+          travel
+        </span>
+        <img src="../img/logo.png" alt="logo__campos">
       </div>
-      <div id="email">
-        <label for="email">Email:</label>
-        <input type="email" name="email" id="email" placeholder="Digite seu email">
+      <h2>Crie sua conta ✨</h2>
+      <p>É rápido, gratuito e você ganha ofertas exclusivas!</p>
+      <div id="form_cadastro">
+      <div id="cadastro__nome">
+        <label for="nome">NOME COMPLETO:</label>
+        <input type="text" name="nome" id="cadastro__nome" placeholder="Insira seu nome">
       </div>
-      <div id="container__origem">
-        <label for="origem">Digite seu local de origem:</label>
-        <input type="text" name="origem" id="origem" placeholder="Insira o local de origem">
+      <div id="cadastro_email">
+        <label for="email">E-MAIL:</label>
+        <input type="email" name="email" id="cadastro_email" placeholder="Digite seu email">
       </div>
-      <div id="container__nascimento">
-        <label for="nascimento">Data de nascimento:</label>
-        <input type="date" name="nascimento" id="nascimento">
+      <div id="cadastro_telefone">
+        <label for="nascimento">TELEFONE:</label>
+        <input type="tel" name="telefone" id="cadastro_telefone" placeholder="(11)99999-9999">
       </div>
-      <div id="password">
-        <label for="password">Password:</label>
-        <input type="password" name="password" id="password" placeholder="Digite sua senha">
+      <div id="cadastro_password">
+        <label for="password">SENHA:</label>
+        <input type="password" name="password" id="cadastro_password" placeholder="Mínimo 6 caracteres">
       </div>
-      <button type="submit">Entrar</button>
+      <div id="conf_password">
+        <label for="password">CONFIRMAR SENHA:</label>
+        <input type="password" name="password" id="conf_password" placeholder="Repita a senha
+        ">
+      </div>
+      <div id="cadastro_termos">
+        <input type="checkbox" id="cadastro_termos" name="cadastro_termos" value="cadastro_termos" checked><label for="ida__volta"> Li
+          e aceito os <a href="###">Termos de Uso</a> e a <a href="">Política de Privacidade</a></label>
+      </div>
+      </div>
+      <button id="cadastro_botao" type="submit">Criar minha conta</button>
     </div>
   </main>
   <footer id="rodape">
